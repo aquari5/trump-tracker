@@ -1585,7 +1585,7 @@
   "truth:https://www.trumpstruth.org/statuses/43791",
   "truth:https://www.trumpstruth.org/statuses/43792"
  ],
- "last_alerts_run": "2026-12-02T07:51+00:00",
+ "last_alerts_run": "2026-12-02T08:01+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
@@ -2073,6 +2073,6 @@
   "20036857",
   "20037919"
  ],
- "last_trades_run": "2026-12-01T12:00+00:00",
+ "last_trades_run": "2026-12-02T08:01+00:00",
  "last_weekly": "2026-11-29T07:07+00:00"
 }
