@@ -1620,9 +1620,10 @@
   "truth:https://www.trumpstruth.org/statuses/43818",
   "truth:https://www.trumpstruth.org/statuses/43820",
   "truth:https://www.trumpstruth.org/statuses/43821",
-  "truth:https://www.trumpstruth.org/statuses/43822"
+  "truth:https://www.trumpstruth.org/statuses/43822",
+  "wh-statements:https://www.whitehouse.gov/?p=55714"
  ],
- "last_alerts_run": "2026-12-04T19:54+00:00",
+ "last_alerts_run": "2026-12-04T20:04+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
@@ -2109,8 +2110,14 @@
   "20036908",
   "20036857",
   "20037919",
-  "20035340"
+  "20035340",
+  "20036879",
+  "20035601",
+  "20037952",
+  "20037958",
+  "20037954",
+  "20037956"
  ],
- "last_trades_run": "2026-12-04T00:03+00:00",
+ "last_trades_run": "2026-12-04T20:04+00:00",
  "last_weekly": "2026-11-29T07:07+00:00"
 }
