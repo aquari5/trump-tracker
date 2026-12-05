@@ -1627,9 +1627,10 @@
   "wh:https://www.whitehouse.gov/?p=55760",
   "truth:https://www.trumpstruth.org/statuses/43823",
   "truth:https://www.trumpstruth.org/statuses/43824",
-  "truth:https://www.trumpstruth.org/statuses/43825"
+  "truth:https://www.trumpstruth.org/statuses/43825",
+  "truth:https://www.trumpstruth.org/statuses/43826"
  ],
- "last_alerts_run": "2026-12-05T16:25+00:00",
+ "last_alerts_run": "2026-12-05T16:35+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
