@@ -26,6 +26,12 @@ def _classes(ticker: str) -> tuple:
     return ("etf", "stocks") if ticker in ETFS else ("stocks", "etf")
 
 
+_names: dict[str, str] = {}
+SUFFIXES = {"inc", "incorporated", "corp", "corporation", "co", "company", "the", "ltd", "limited", "plc",
+            "holdings", "group", "global", "class", "common", "stock", "shares", "ordinary", "a", "b", "c",
+            "sa", "nv", "ag", "se", "adr", "american", "depositary", "and", "&", "technologies"}
+
+
 def _nasdaq(ticker: str) -> Optional[float]:
     for cls in _classes(ticker):
         resp = session.get(NASDAQ.format(sym=ticker, cls=cls), timeout=15,
@@ -33,8 +39,30 @@ def _nasdaq(ticker: str) -> Optional[float]:
         data = resp.json().get("data") if resp.ok else None
         price = ((data or {}).get("primaryData") or {}).get("lastSalePrice")
         if price:
+            _names[ticker] = data.get("companyName") or ""
             return float(price.replace("$", "").replace(",", ""))
     return None
+
+
+def _words(name: str) -> set:
+    return {w for w in re.findall(r"[a-z0-9]+", name.lower()) if w not in SUFFIXES and len(w) > 1}
+
+
+def ticker_matches(ticker: str, name: str) -> bool:
+    """Does `ticker` currently belong to the company called `name`? Tickers get reused: after
+    Paramount merged into Skydance, PARA went to an unrelated penny stock."""
+    ticker = ticker.strip().upper()
+    if not get_price(ticker):
+        return False
+    listed = _names.get(ticker)
+    if not listed:
+        return True  # only Yahoo answered, so there is no name to compare
+    if _words(listed) & _words(name):
+        return True
+    # Acronyms: "TSMC" for "Taiwan Semiconductor Manufacturing Company".
+    initials = "".join(w[0] for w in re.findall(r"[A-Za-z]+", listed)[:6]).lower()
+    short = re.sub(r"[^a-z]", "", name.lower())
+    return len(short) >= 2 and initials.startswith(short)
 
 
 def _yahoo(ticker: str) -> Optional[float]:

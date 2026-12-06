@@ -16,7 +16,7 @@ from pathlib import Path
 
 import requests
 
-from .prices import get_price, lookup_ticker
+from .prices import get_price, lookup_ticker, ticker_matches
 from .sources import Post
 
 log = logging.getLogger(__name__)
@@ -276,7 +276,11 @@ def resolve_tickers(analyses) -> None:
             if not c.listed:
                 c.ticker = ""  # e.g. a private ethanol producer must not match a listed namesake
                 continue
-            candidates = [c.ticker, ticker_from_name(c.name), lookup_ticker(c.name)]
+            # The model's ticker must still belong to that company; our own name list is curated,
+            # so it only needs a live price.
+            if c.ticker and ticker_matches(c.ticker, c.name):
+                continue
+            candidates = [ticker_from_name(c.name), lookup_ticker(c.name)]
             c.ticker = next((t for t in candidates if t and get_price(t)), "")
 
 
