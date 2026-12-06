@@ -1643,9 +1643,11 @@
   "truth:https://www.trumpstruth.org/statuses/43838",
   "truth:https://www.trumpstruth.org/statuses/43839",
   "truth:https://www.trumpstruth.org/statuses/43840",
-  "truth:https://www.trumpstruth.org/statuses/43841"
+  "truth:https://www.trumpstruth.org/statuses/43841",
+  "truth:https://www.trumpstruth.org/statuses/43842",
+  "truth:https://www.trumpstruth.org/statuses/43843"
  ],
- "last_alerts_run": "2026-12-06T12:48+00:00",
+ "last_alerts_run": "2026-12-06T12:58+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
