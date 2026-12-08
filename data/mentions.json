@@ -648,5 +648,18 @@
   "importance": 4,
   "price": 167.2507,
   "spy": 721.4
+ },
+ {
+  "recorded": "2026-12-08T11:31+00:00",
+  "posted": "2026-12-08T11:30:22+00:00",
+  "post_id": "truth:https://www.trumpstruth.org/statuses/43894",
+  "source": "Trump – Truth Social",
+  "url": "https://truthsocial.com/@realDonaldTrump/117750459401151560",
+  "ticker": "NVDA",
+  "name": "Nvidia",
+  "effect": "positive",
+  "importance": 4,
+  "price": 133.6,
+  "spy": 723.7583
  }
 ]
