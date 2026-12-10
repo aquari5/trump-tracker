@@ -1717,9 +1717,18 @@
   "wh-statements:https://www.whitehouse.gov/?p=56034",
   "wh:https://www.whitehouse.gov/?p=56050",
   "truth:https://www.trumpstruth.org/statuses/43919",
-  "truth:https://www.trumpstruth.org/statuses/43920"
+  "truth:https://www.trumpstruth.org/statuses/43920",
+  "truth:https://www.trumpstruth.org/statuses/43928",
+  "truth:https://www.trumpstruth.org/statuses/43929",
+  "truth:https://www.trumpstruth.org/statuses/43925",
+  "truth:https://www.trumpstruth.org/statuses/43926",
+  "truth:https://www.trumpstruth.org/statuses/43927",
+  "truth:https://www.trumpstruth.org/statuses/43921",
+  "truth:https://www.trumpstruth.org/statuses/43922",
+  "truth:https://www.trumpstruth.org/statuses/43923",
+  "truth:https://www.trumpstruth.org/statuses/43924"
  ],
- "last_alerts_run": "2026-12-10T11:04+00:00",
+ "last_alerts_run": "2026-12-10T11:14+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
