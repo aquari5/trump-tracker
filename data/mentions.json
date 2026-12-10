@@ -661,5 +661,31 @@
   "importance": 4,
   "price": 133.6,
   "spy": 723.7583
+ },
+ {
+  "recorded": "2026-12-10T16:15+00:00",
+  "posted": "2026-12-10T16:14:28+00:00",
+  "post_id": "wh:https://www.whitehouse.gov/?p=56037",
+  "source": "Biały Dom – decyzje prezydenta",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+  "ticker": "GEO",
+  "name": "The GEO Group, Inc.",
+  "effect": "positive",
+  "importance": 4,
+  "price": 34.37,
+  "spy": 713.145
+ },
+ {
+  "recorded": "2026-12-10T16:15+00:00",
+  "posted": "2026-12-10T16:14:28+00:00",
+  "post_id": "wh:https://www.whitehouse.gov/?p=56037",
+  "source": "Biały Dom – decyzje prezydenta",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+  "ticker": "CXW",
+  "name": "CoreCivic, Inc.",
+  "effect": "positive",
+  "importance": 4,
+  "price": 32.13,
+  "spy": 713.145
  }
 ]
