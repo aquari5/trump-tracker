@@ -687,5 +687,31 @@
   "importance": 4,
   "price": 32.13,
   "spy": 713.145
+ },
+ {
+  "recorded": "2026-12-10T20:36+00:00",
+  "posted": "2026-12-10T20:26:23+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=56068",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+  "ticker": "DKNG",
+  "name": "DraftKings Inc.",
+  "effect": "negative",
+  "importance": 4,
+  "price": 16.635,
+  "spy": 705.39
+ },
+ {
+  "recorded": "2026-12-10T20:36+00:00",
+  "posted": "2026-12-10T20:26:23+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=56068",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+  "ticker": "FLUT",
+  "name": "Flutter Entertainment plc",
+  "effect": "negative",
+  "importance": 4,
+  "price": 67.1,
+  "spy": 705.39
  }
 ]
