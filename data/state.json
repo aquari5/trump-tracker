@@ -1763,7 +1763,7 @@
   "wh-statements:https://www.whitehouse.gov/?p=56303",
   "wh:https://www.whitehouse.gov/?p=56343"
  ],
- "last_alerts_run": "2026-12-15T16:11+00:00",
+ "last_alerts_run": "2026-12-15T16:21+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
@@ -2276,8 +2276,9 @@
   "9116425",
   "20036867",
   "9116437",
-  "20038015"
+  "20038015",
+  "20037991"
  ],
- "last_trades_run": "2026-12-14T20:19+00:00",
+ "last_trades_run": "2026-12-15T16:21+00:00",
  "last_weekly": "2026-12-13T07:08+00:00"
 }
