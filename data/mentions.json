@@ -778,5 +778,70 @@
   "importance": 4,
   "price": 60.6089,
   "spy": 697.4882
+ },
+ {
+  "recorded": "2026-12-16T23:54+00:00",
+  "posted": "2026-12-16T23:49:13+00:00",
+  "post_id": "truth:https://www.trumpstruth.org/statuses/43965",
+  "source": "Trump – Truth Social",
+  "url": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "effect": "positive",
+  "importance": 4,
+  "price": 250.6975,
+  "spy": 697.5313
+ },
+ {
+  "recorded": "2026-12-16T23:54+00:00",
+  "posted": "2026-12-16T23:49:13+00:00",
+  "post_id": "truth:https://www.trumpstruth.org/statuses/43965",
+  "source": "Trump – Truth Social",
+  "url": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "effect": "positive",
+  "importance": 4,
+  "price": 424.0,
+  "spy": 697.5313
+ },
+ {
+  "recorded": "2026-12-16T23:54+00:00",
+  "posted": "2026-12-16T23:49:13+00:00",
+  "post_id": "truth:https://www.trumpstruth.org/statuses/43965",
+  "source": "Trump – Truth Social",
+  "url": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
+  "ticker": "GOOGL",
+  "name": "Alphabet",
+  "effect": "positive",
+  "importance": 4,
+  "price": 267.08,
+  "spy": 697.5313
+ },
+ {
+  "recorded": "2026-12-16T23:54+00:00",
+  "posted": "2026-12-16T23:49:13+00:00",
+  "post_id": "truth:https://www.trumpstruth.org/statuses/43965",
+  "source": "Trump – Truth Social",
+  "url": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
+  "ticker": "META",
+  "name": "Meta",
+  "effect": "positive",
+  "importance": 4,
+  "price": 679.4638,
+  "spy": 697.5313
+ },
+ {
+  "recorded": "2026-12-16T23:54+00:00",
+  "posted": "2026-12-16T23:49:13+00:00",
+  "post_id": "truth:https://www.trumpstruth.org/statuses/43965",
+  "source": "Trump – Truth Social",
+  "url": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
+  "ticker": "NVDA",
+  "name": "NVIDIA",
+  "effect": "positive",
+  "importance": 4,
+  "price": 124.8402,
+  "spy": 697.5313
  }
 ]
