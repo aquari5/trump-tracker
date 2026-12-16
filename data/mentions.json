@@ -713,5 +713,70 @@
   "importance": 4,
   "price": 67.1,
   "spy": 705.39
+ },
+ {
+  "recorded": "2026-12-16T23:03+00:00",
+  "posted": "2026-12-16T22:53:48+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=59006",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+  "ticker": "V",
+  "name": "Visa",
+  "effect": "positive",
+  "importance": 4,
+  "price": 418.4,
+  "spy": 697.4882
+ },
+ {
+  "recorded": "2026-12-16T23:03+00:00",
+  "posted": "2026-12-16T22:53:48+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=59006",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+  "ticker": "MA",
+  "name": "Mastercard",
+  "effect": "positive",
+  "importance": 4,
+  "price": 642.54,
+  "spy": 697.4882
+ },
+ {
+  "recorded": "2026-12-16T23:03+00:00",
+  "posted": "2026-12-16T22:53:48+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=59006",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+  "ticker": "F",
+  "name": "Ford",
+  "effect": "positive",
+  "importance": 4,
+  "price": 11.43,
+  "spy": 697.4882
+ },
+ {
+  "recorded": "2026-12-16T23:03+00:00",
+  "posted": "2026-12-16T22:53:48+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=59006",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+  "ticker": "GM",
+  "name": "General Motors",
+  "effect": "positive",
+  "importance": 4,
+  "price": 82.57,
+  "spy": 697.4882
+ },
+ {
+  "recorded": "2026-12-16T23:03+00:00",
+  "posted": "2026-12-16T22:53:48+00:00",
+  "post_id": "wh-statements:https://www.whitehouse.gov/?p=59006",
+  "source": "Biały Dom – oświadczenia",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+  "ticker": "ADM",
+  "name": "Archer-Daniels-Midland",
+  "effect": "positive",
+  "importance": 4,
+  "price": 60.6089,
+  "spy": 697.4882
  }
 ]
