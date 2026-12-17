@@ -1782,9 +1782,13 @@
   "truth:https://www.trumpstruth.org/statuses/43963",
   "wh-statements:https://www.whitehouse.gov/?p=59013",
   "truth:https://www.trumpstruth.org/statuses/43966",
-  "truth:https://www.trumpstruth.org/statuses/43967"
+  "truth:https://www.trumpstruth.org/statuses/43967",
+  "truth:https://www.trumpstruth.org/statuses/43970",
+  "truth:https://www.trumpstruth.org/statuses/43971",
+  "truth:https://www.trumpstruth.org/statuses/43968",
+  "truth:https://www.trumpstruth.org/statuses/43969"
  ],
- "last_alerts_run": "2026-12-17T12:13+00:00",
+ "last_alerts_run": "2026-12-17T12:23+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
