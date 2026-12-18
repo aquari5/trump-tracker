@@ -1801,9 +1801,11 @@
   "wh-statements:https://www.whitehouse.gov/?p=59050",
   "truth:https://www.trumpstruth.org/statuses/43984",
   "truth:https://www.trumpstruth.org/statuses/43985",
-  "truth:https://www.trumpstruth.org/statuses/43986"
+  "truth:https://www.trumpstruth.org/statuses/43986",
+  "truth:https://www.trumpstruth.org/statuses/43987",
+  "truth:https://www.trumpstruth.org/statuses/43988"
  ],
- "last_alerts_run": "2026-12-18T18:05+00:00",
+ "last_alerts_run": "2026-12-18T18:16+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
