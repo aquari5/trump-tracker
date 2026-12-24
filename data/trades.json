@@ -610,5 +610,41 @@
   "description": "",
   "price_then": null,
   "spy_then": 722.29
+ },
+ {
+  "filed": "2026-12-22",
+  "name": "Byron Donalds",
+  "district": "FL19",
+  "doc_id": "20037998",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+  "ticker": "DXCM",
+  "asset": "DexCom, Inc.",
+  "asset_type": "ST",
+  "type": "Kupno",
+  "date": "2026-11-10",
+  "amount": "$1,001 - $15,000",
+  "amount_floor": 1001,
+  "owner": "sam/a",
+  "description": "",
+  "price_then": null,
+  "spy_then": null
+ },
+ {
+  "filed": "2026-12-22",
+  "name": "Byron Donalds",
+  "district": "FL19",
+  "doc_id": "20037998",
+  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+  "ticker": "DXCM",
+  "asset": "DexCom, Inc.",
+  "asset_type": "ST",
+  "type": "Kupno",
+  "date": "2026-11-10",
+  "amount": "$1,001 - $15,000",
+  "amount_floor": 1001,
+  "owner": "małżonek",
+  "description": "",
+  "price_then": null,
+  "spy_then": null
  }
 ]
