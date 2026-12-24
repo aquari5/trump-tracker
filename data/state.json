@@ -1899,7 +1899,7 @@
   "truth:https://www.trumpstruth.org/statuses/44075",
   "wh-statements:https://www.whitehouse.gov/?p=59346"
  ],
- "last_alerts_run": "2026-12-24T20:32+00:00",
+ "last_alerts_run": "2026-12-24T20:42+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
@@ -2435,8 +2435,9 @@
   "20037985",
   "20038076",
   "20035402",
-  "20037998"
+  "20037998",
+  "20038106"
  ],
- "last_trades_run": "2026-12-24T00:41+00:00",
+ "last_trades_run": "2026-12-24T20:42+00:00",
  "last_weekly": "2026-12-20T07:07+00:00"
 }
