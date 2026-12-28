@@ -1932,9 +1932,10 @@
   "truth:https://www.trumpstruth.org/statuses/44099",
   "truth:https://www.trumpstruth.org/statuses/44100",
   "truth:https://www.trumpstruth.org/statuses/44101",
-  "truth:https://www.trumpstruth.org/statuses/44109"
+  "truth:https://www.trumpstruth.org/statuses/44109",
+  "truth:https://www.trumpstruth.org/statuses/44110"
  ],
- "last_alerts_run": "2026-12-28T16:06+00:00",
+ "last_alerts_run": "2026-12-28T16:15+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
