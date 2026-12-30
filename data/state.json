@@ -1949,9 +1949,11 @@
   "truth:https://www.trumpstruth.org/statuses/44121",
   "truth:https://www.trumpstruth.org/statuses/44122",
   "truth:https://www.trumpstruth.org/statuses/44123",
-  "wh-statements:https://www.whitehouse.gov/?p=59419"
+  "wh-statements:https://www.whitehouse.gov/?p=59419",
+  "truth:https://www.trumpstruth.org/statuses/44124",
+  "truth:https://www.trumpstruth.org/statuses/44125"
  ],
- "last_alerts_run": "2026-12-30T04:28+00:00",
+ "last_alerts_run": "2026-12-30T04:38+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
