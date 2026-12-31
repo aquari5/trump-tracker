@@ -1970,9 +1970,10 @@
   "truth:https://www.trumpstruth.org/statuses/44135",
   "truth:https://www.trumpstruth.org/statuses/44136",
   "wh:https://www.whitehouse.gov/?p=59504",
-  "wh:https://www.whitehouse.gov/?p=59500"
+  "wh:https://www.whitehouse.gov/?p=59500",
+  "wh:https://www.whitehouse.gov/?p=59517"
  ],
- "last_alerts_run": "2026-12-31T21:51+00:00",
+ "last_alerts_run": "2026-12-31T22:01+00:00",
  "seen_filings": [
   "20034201",
   "20033751",
